@@ -1,0 +1,22 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May 18 11:44:47 2026 
+Best design point: 1
+Design specs: 
+	xf	corner	Nominal - 
+	OUT NOISE		Error	No
+	total noise		Error	No
+Design parameters: 
+	S0		3.3
+	S1		3.3
+	S2		3.3
+	S3		3.3
+	VIN_PULSE		0
+	TF		1u
+	TR		1u
+
+Interactive.112
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.112 completed. 
+Current time: Mon May 18 11:44:55 2026 

@@ -1,0 +1,20 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May 18 11:45:26 2026 
+Best design point: 1
+Design specs: 
+	Linerity	corner	Nominal - 
+Design parameters: 
+	S0		3.3
+	S1		3.3
+	S2		3.3
+	S3		3.3
+	VIN_PULSE		0
+	TF		1u
+	TR		1u
+
+Interactive.113
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.113 completed. 
+Current time: Mon May 18 11:45:35 2026 

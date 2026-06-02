@@ -1,0 +1,27 @@
+Starting Monte Carlo Sampling...
+
+Current time: Mon May 18 11:41:47 2026 
+
+Variation: All
+Sampling Method: Low-Discrepancy Sequence
+Seed: 
+
+MonteCarlo.11
+Number of points completed: 100
+Number of simulation errors: 0
+MonteCarlo.11 completed. 
+Current time: Mon May 18 11:44:02 2026 
+Monte Carlo Sampling yield summary:
+Number of spec values are in this yield data: 2
+wakeup_MC	Nominal - 
+	OUT NOISE:	Yield	0%
+		Min 0	Max 0	Mean 0	Number of errors 5
+wakeup_MC	Nominal - 
+	total noise:	Yield	0%
+		Min 0	Max 0	Mean 0	Number of errors 5
+
+wakeup_MC
+	Overall Yield	0%	Number of points passed	0	Total number of points	5
+
+Estimated yield = 0% (0/5), 5 errors
+Estimated yield (No opregions) = 0% (0/5)

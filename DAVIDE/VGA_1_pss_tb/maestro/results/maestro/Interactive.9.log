@@ -1,0 +1,78 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sun May  3 08:23:28 2026 
+Best design point: 1
+Design specs: 
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_0 - 
+	d2_db		98.09
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_1 - 
+	d2_db		89.5
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_2 - 
+	d2_db		98.15
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_3 - 
+	d2_db		89.53
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_4 - 
+	d2_db		99.22
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_5 - 
+	d2_db		27.05
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_6 - 
+	d2_db		99.21
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_7 - 
+	d2_db		27.05
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_8 - 
+	d2_db		98.52
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_9 - 
+	d2_db		87.16
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_10 - 
+	d2_db		98.59
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_11 - 
+	d2_db		87.18
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_12 - 
+	d2_db		99.2
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_13 - 
+	d2_db		25.95
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_14 - 
+	d2_db		99.3
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_15 - 
+	d2_db		25.95
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_16 - 
+	d2_db		98.87
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_17 - 
+	d2_db		91.13
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_18 - 
+	d2_db		98.92
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_19 - 
+	d2_db		91.15
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_20 - 
+	d2_db		99.87
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_21 - 
+	d2_db		28.69
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_22 - 
+	d2_db		99.86
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_23 - 
+	d2_db		28.69
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_24 - 
+	d2_db		99.26
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_25 - 
+	d2_db		88.85
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_26 - 
+	d2_db		99.32
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_27 - 
+	d2_db		88.87
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_28 - 
+	d2_db		99.88
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_29 - 
+	d2_db		27.53
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_30 - 
+	d2_db		99.94
+	VGA_VGA_1_pss_tb_1	corner	CMOS_CAP_VDD_TEMP_31 - 
+	d2_db		27.53
+	VGA_VGA_1_pss_tb_1	corner	Nominal - 
+	d2_db		91.7
+Design parameters: 
+
+Interactive.9
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.9 completed. 
+Current time: Sun May  3 08:24:05 2026 

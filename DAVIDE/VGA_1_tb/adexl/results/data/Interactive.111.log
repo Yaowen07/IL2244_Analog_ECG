@@ -1,0 +1,20 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Thu Apr 23 07:48:13 2026 
+Best design point: 1
+Design specs: 
+	VGA:VGA_1_tb:1	corner	Nominal - 
+	total noise		59.16u
+Design parameters: 
+	S0		3.3
+	S1		3.3
+	S2		3.3
+	S3		3.3
+	VDD		3.3
+	V_FREQ		1K
+
+Interactive.111
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.111 completed. 
+Current time: Thu Apr 23 07:48:22 2026 
